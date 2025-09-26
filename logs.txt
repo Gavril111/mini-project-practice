@@ -1,0 +1,5 @@
+INFO User logged in
+ERROR File not found
+WARNING Disk space low
+INFO Request processed
+ERROR File not found
